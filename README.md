@@ -109,7 +109,7 @@ Production: ./app/src/google-services.json
 ### Build
     ./gradlew assembleDebug
 
-## Download App
+## Download App in Playstore or Google play
 
 <p align="center">
 <a href='https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="50%"/></a>
